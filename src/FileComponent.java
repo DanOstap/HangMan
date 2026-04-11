@@ -5,8 +5,7 @@ import java.util.Random;
 import java.util.Scanner;
 
 public class FileComponent {
-    public String[] words ={ "Phome","Name","Keyboard","Tail","Headphone"};
-
+    public String[] words ={ "phone","name","keyboard","tail","headphone"};
 
     public void  CreateFile(){
         try{
@@ -21,7 +20,6 @@ public class FileComponent {
             e.printStackTrace();
         }
     }
-
 
     public String ReadFile(){
         String test  = "";
@@ -40,7 +38,6 @@ public class FileComponent {
         }
         return test;
     }
-
 
     public void WriteFile(){
         try {
